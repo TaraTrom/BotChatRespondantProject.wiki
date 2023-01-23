@@ -51,11 +51,8 @@ This business mission is expected to be achieved by the change in responsibility
 
 
 ## Information environment
-Describe the overall strategy for the organization level decisions on common bases for multiple information systems. It should include the following items.
-a) project portfolio – when multiple system projects are running or planned to pursue the same business goal, the priority, relative positioning and possible constraints come from the portfolio management strategy.
-b) long term system plan – when common system infrastructure or architecture has been decided or planned, it should be described as constraints on possible design decisions.
-c) database configuration – an organization level database configuration plan and possible
-constraints on availability and accessibility of organization global data should be specified.
+The project portfolio is to have the priority be all three divisions pursuing the same overall business goal, which is to increase the amount of positive growth in terms of consumer interaction, but by different means. The long-term system plan is to increase client interaction with an increasing consumer base in continued positive manner, without added strain to company employees. The database configuration should be designed in such a way that it holds all linked consumer reactions and search results be recorded and organized. It should be provided to both the future projections division on social engagement and the bot in charge of generating responses to consumers. 
+
 
 # Business operational requirements
 
