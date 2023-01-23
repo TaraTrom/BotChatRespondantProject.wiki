@@ -70,7 +70,8 @@ The conditions to be imposed in conducting the business process are that the bot
 
 
 ## Business operational modes
-Describe methods to conduct the business operation in an unsteady state, for example, a state when business operations might be extremely busy due to some intensive occurrence of events. An unsteady state of business operation includes a manual operation mode when the proposed system is not available due to some unexpected situation like an accident or natural disaster.
+The necessary methods to conduct the business operation in an unsteady state are to update proposed response timeframes when there are extreme influxes of interaction with the system to avoid burnout from employees and computer systems. The second division - projection team - will develop these new timeframes and their lengths based off of current events. If the system loses power due to external events, it will have a statement by the client provided the social media companies' servers are not down and the statement will update on potential working dates. 
+
 
 ## Business operational quality
 Define the level of quality required for the business operation. For example, a business process may address required urgency with higher priority than the reliability of the business process.
