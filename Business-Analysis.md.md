@@ -2,14 +2,12 @@
 
 
 ## Business purpose
-The organization Social Media Managment is pursuing new business because chat responses have been increasing in recent times. In the past it was simple to respond to responses due to their low frequency, but now it is past our staffs' abilities. And we are pursuing the use of a bot software to help manage these influxes of responses instead of continuing to hire an increasingly unknown number of new staff. 
+The purpose of the business is to provide a personalized management for social media accounts and allow the customer to focus on producing media (rather than managing responses to an unknown number of consumers). The organization Personal Social Media Managment is pursuing new business because chat responses have been increasing in recent times. In the past it was simple to respond to responses due to their low frequency, but now it is past our staffs' abilities. And we are pursuing the use of a bot software to help manage these influxes of responses instead of continuing to hire an increasingly unknown number of new staff. 
 
 
 ## Business scope
-Define the business domain under consideration by:
-a) identifying the business domain by name;
-b) defining the range of business activities included in the business domain concerned. The scope can be defined in terms of divisions in the organization and external entities that relate directly to the business activities, or functions to be performed by the business activities. It is helpful to show environmental entities that are outside of the scope;
-c) describing the scope of the system being developed or changed. The description includes assumptions on which business activities are supported by the system.
+The business domain is defined by its name: Personal Social Media Managment. It is responsible for managing the public image and estimating public response to the media produced across multiple accounts. The range of the business activities is monitoring, compiling data, and responding to user inputs across all social media accounts. The proposed system changes would allow all responses to be recorded, analyzed, and responded to within three business days. It is currently only possible to provide the features to top voted comments of 100 likes or more and within seven business days. 
+
 
 ## Overview
 Describe major internal divisions and external entities of the business domain concerned and how they are interrelated. A diagrammatic description is recommended.
