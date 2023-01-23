@@ -66,8 +66,8 @@ The business has the operational rules to not break any terms of service contrac
 
  
 ## Business operational constraints
+The conditions to be imposed in conducting the business process are that the bot will respond within 3 business days and the response will follow terms and service of the involved social media page. And every occurrence of the bot generating a response will be recorded and reviewed within seven business days by the fourth division. 
 
-Describe conditions to be imposed in conducting the business process. The conditions may be on a performance constraint (e.g., the process shall be finished within a day after the triggering event occurs), or may be from a management requisite such as 'every occurrence of the process shall be monitored and recorded'.
 
 ## Business operational modes
 Describe methods to conduct the business operation in an unsteady state, for example, a state when business operations might be extremely busy due to some intensive occurrence of events. An unsteady state of business operation includes a manual operation mode when the proposed system is not available due to some unexpected situation like an accident or natural disaster.
