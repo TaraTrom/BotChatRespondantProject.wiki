@@ -1,6 +1,6 @@
 # Business Requirements Specification (BRS)
 
-Business Requirements Specifications are in general, are the beginning specifications outlined by the customer and software supplier. The customer's business requirements about features and functionality for supplier software are defined by functional requirements and non-functional requirements. These provide the basis for the supplier to build software specific to the client's needs and goals. 
+Business Requirements Specifications are in general, are the beginning specifications outlined by the customer and the needs of the potential users. The customer's business requirements about features and functionality for supplier software are defined by functional requirements and non-functional requirements. These provide the basis for the supplier to build software specific to the client's needs and goals. 
 
 
 # Reading Notes
@@ -11,7 +11,7 @@ Business or Mission Analysis
 
    Mission Analysis is where the needs of the business and the stakeholders are examined. Its purpose is to understand the market problem, generate potential solutions, and then start the process of implementing a potential solution. It is defined by the identification, characterization, and assessment of a business problem (Business or Mission Analysis).
 
-[Business or Mission Analysis](https://www.sebokwiki.org/wiki/Business_or_Mission_Analysis)
+(https://www.sebokwiki.org/wiki/Business_or_Mission_Analysis)
 
 
 
@@ -90,7 +90,7 @@ https://ieeexplore-ieee-org.ezproxy.fgcu.edu/document/8559686/citations#citation
       It is required to define the scope considering the nature and technology capabilities, drafting, and confirming with the business.
 
    Step 4: Formulate BA Plan
-      It is required to chose the best business analysis deliverables, define the list of deliverables, and declare the timelines. 
+      It is required to choose the best business analysis deliverables, define the list of deliverables, and declare the timelines. 
 
    Step 5: Define Detailed Requirements
       It is required to draw out the information to understand business needs, create draft, and reviewing/validating each deliverable. 
@@ -123,8 +123,16 @@ https://www.bridging-the-gap.com/business-analysis-process/
 
 ## "Software Requirements" Weigers book Ch. 5 Establishing the business requirements
 
+The requirements development process assets are as follows: requirements development process, requirements allocation procedure, requirements prioritization procedure, vision and scope template, use case template, software requirements specification template, and requirements review checklist (Weigers).
+
+The requirements management process assets are as follows: requirements management process, requirements status tracking procedure, change control process, change control board charter template, requirements change impact analysis checklist, and requirements tracing procedure (Weigers).
+
 
 # My Business Analysis
-Describe what you did to prepare to create the BRS.
-Clearly describe your information literacy skills using terms from the Research / Information Literacy page.
-Describe your ability to acquire and apply new knowledge as needed, using appropriate learning strategies. Make yourself sound good.  
+The BRS are where the customer requirements and the needs of users meet. The customer requirements are outlined using both the functional and non-functional features in the scope of the mission problem and the scope of the potential solutions.
+
+In order to create the BRS, the identifying the business objective or problem is key. Then the scope of the business problem is outlined due to the capabilities of the technology and project nature. Then it is important to draw up a plan of the deliverables and timetables. Also, a detailed requirements list will be drawn up. And finally, it is planned to implement and review impact. 
+
+The information literacy skills are being able to research effectively with credible and reliable information drawn upon multiple resources. If necessary, action steps may be taken to review information with credible experts in research technology. 
+
+My ability to acquire and apply new knowledge as needed, is supported by my experience researching past projects and applying the knowledge gained to future endeavors. My hope is to continue to improve my knowledge of future subjects with the skills of searching for multiple sources and verifying information. 
