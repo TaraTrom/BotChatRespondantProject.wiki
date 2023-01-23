@@ -92,15 +92,23 @@ https://www.bridging-the-gap.com/business-analysis-process/
    Reasearch is the process of identifying and collecting reputable information from numerous places (Vanselow).
 
    Potential Resources to Use:
+
       Libraries 
+
       Academic Databases
+
       Google Scholar
+
       Power Searching with Google
+
 
 (https://sites.google.com/site/profvanselow/success/research)
 
 
 ## "Software Requirements" Weigers book Ch. 4 The business analyst
+   The business analyst tasks are as follows: define business requirements, plan the requirements approach, identify project stakeholders and user classes, elicit requirements, analyze requirements, document requirements, communicate requirements, lead requirements validation, facilitate requirements prioritization, and manage requirements (Weigers).
+   The necessary analyst skills are as followed: listening skills, interviewing skills, thinking on your feet, analytical skills, systems thinking skills, learning skills, facilitation skills, leadership skills, observational skills, communication skills, organizational skills, modeling skills, interpersonal skills, and creativity (Weigers). 
+   
 
 ## "Software Requirements" Weigers book Ch. 5 Establishing the business requirements
 
