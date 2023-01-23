@@ -136,3 +136,6 @@ In order to create the BRS, the identifying the business objective or problem is
 The information literacy skills are being able to research effectively with credible and reliable information drawn upon multiple resources. If necessary, action steps may be taken to review information with credible experts in research technology. 
 
 My ability to acquire and apply new knowledge as needed, is supported by my experience researching past projects and applying the knowledge gained to future endeavors. My hope is to continue to improve my knowledge of future subjects with the skills of searching for multiple sources and verifying information. 
+
+Link to Business Analysis.md:
+https://github.com/TaraTrom/BotChatRespondantProject/wiki/Business-Analysis.md
