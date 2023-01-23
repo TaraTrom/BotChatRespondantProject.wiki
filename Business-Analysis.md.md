@@ -47,7 +47,8 @@ The desired business result to be obtained through this proposed system are an i
 
 
 ## Business model
-Describe methods by which the business mission is expected to be achieved. The description should be concentrated on the methods supported by the system to be developed or changed with the items such as product and services, geographies and locales, distribution channels, business alliance and partnership, and finance and revenue model.
+This business mission is expected to be achieved by the change in responsibility for the response division, and an increase in the bot generation of responses. The generated responses will initially be reviewed by team members and averages to be reviewed by client before approval. Once the bot responses reach ninety percent approval rating from the review team, the bot can hold the main responsibility of responding to consumers but will still be supervised by review team on a as need basis. The bot's responses will all be recorded and sent to the projection team for further analysis on perception. 
+
 
 ## Information environment
 Describe the overall strategy for the organization level decisions on common bases for multiple information systems. It should include the following items.
