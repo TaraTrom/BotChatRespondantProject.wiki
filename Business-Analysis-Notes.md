@@ -91,16 +91,7 @@ https://www.bridging-the-gap.com/business-analysis-process/
 ## Research / Information Literacy
    Reasearch is the process of identifying and collecting reputable information from numerous places (Vanselow).
 
-   Potential Resources to Use:
-
-      Libraries 
-
-      Academic Databases
-
-      Google Scholar
-
-      Power Searching with Google
-
+   Potential Resources to Use: Libraries, Academic Databases, Google Scholar, and Power Searching with Google
 
 (https://sites.google.com/site/profvanselow/success/research)
 
