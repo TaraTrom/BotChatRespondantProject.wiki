@@ -43,7 +43,8 @@ Some internal environmental factors that could be taken into consideration are t
 
 
 ## Mission, goals, and objectives
-Describe the business results to be obtained through or by the proposed system. 
+The desired business result to be obtained through this proposed system are an increase in consumer interaction through likes, comments, subscribes, followers, shares, or mentions by at least ten percent. And there is a desired increase in response to consumer interactions by fifty percent.
+
 
 ## Business model
 Describe methods by which the business mission is expected to be achieved. The description should be concentrated on the methods supported by the system to be developed or changed with the items such as product and services, geographies and locales, distribution channels, business alliance and partnership, and finance and revenue model.
