@@ -137,5 +137,5 @@ The information literacy skills are being able to research effectively with cred
 
 My ability to acquire and apply new knowledge as needed, is supported by my experience researching past projects and applying the knowledge gained to future endeavors. My hope is to continue to improve my knowledge of future subjects with the skills of searching for multiple sources and verifying information. 
 
-Link to Business Analysis.md:
+# Link to Business Analysis.md:
 https://github.com/TaraTrom/BotChatRespondantProject/wiki/Business-Analysis.md
