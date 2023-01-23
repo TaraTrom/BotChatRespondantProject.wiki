@@ -9,10 +9,11 @@ Business Requirements Specifications are in general, are the beginning specifica
 [Business or Mission Analysis](https://www.sebokwiki.org/wiki/Business_or_Mission_Analysis)
 
 ## 29148-2018 6.2 Business or mission analysis process
-
+https://ieeexplore-ieee-org.ezproxy.fgcu.edu/document/8559686/citations#citations
 ## 29148-2018 8.2.2 BRS example outline
-
+https://ieeexplore-ieee-org.ezproxy.fgcu.edu/document/8559686/citations#citations
 ## 29148-2018 9.3 Business requirements specification (BRS) content
+https://ieeexplore-ieee-org.ezproxy.fgcu.edu/document/8559686/citations#citations
 
 ## The Business Analysis Process: 8 Steps to Being an Effective Business Analyst 
 
