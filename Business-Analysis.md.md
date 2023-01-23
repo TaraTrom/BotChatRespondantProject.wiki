@@ -2,7 +2,8 @@
 
 
 ## Business purpose
-Describe at the organization level the reason and background for which the organization is pursuing new business or changing the current business in order to fit a new management environment. In this context it should describe how the proposed system will contribute to meeting business objectives.
+The organization Social Media Managment is pursuing new business because chat responses have been increasing in recent times. In the past it was simple to respond to responses due to their low frequency, but now it is past our staffs' abilities. And we are pursuing the use of a bot software to help manage these influxes of responses instead of continuing to hire an increasingly unknown number of new staff. 
+
 
 ## Business scope
 Define the business domain under consideration by:
