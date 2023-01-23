@@ -32,13 +32,15 @@ The major stakeholder is the content creator that hires the company to review th
 
 
 # References
-List website where you found information, who you spoke to, etc.
+(https://www.isoqsltd.com/what-is-the-scope-of-my-business/)
+
 
 # Business management requirements
 
 
 ## Business environment
-Define external and internal environmental factors that should be taken into consideration in understanding the new or existing business and eliciting the stakeholder requirements for the system to be developed or changed. The environmental factors should include possible influences to the business and consequently the system from external conditions like market trends, laws and regulations, social responsibilities and technology base.
+Some internal environmental factors that could be taken into consideration are the potential for analysts to fail in projecting public image and future interaction levels. This could be due to poor data collection, poor projection tools, or the human condition being variable. Some external environmental factor at play are online users that do not interact with the client's social media directly, but still provide options on the client, making it difficult to track. Other external environmental factors are other social media creators that may help or hinder client's social engagement and the platforms that host the social media accounts. With the change of bots aiding the divisions in increased levels of user engagement, the client should still be able to review potential responses and direct them as needed. The bot must be in compliance with the rules of each social media page in regard to responses. And the bot should have as strict security measures as the client's own social media accounts. 
+
 
 ## Mission, goals, and objectives
 Describe the business results to be obtained through or by the proposed system. 
