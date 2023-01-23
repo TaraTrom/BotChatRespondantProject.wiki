@@ -58,13 +58,15 @@ The project portfolio is to have the priority be all three divisions pursuing th
 
 
 ## Business processes
-Provide description of the procedures of business activities and possible system interfaces within the processes. The purpose of this information item is to represent how and in which context the system supports the business activities. In general, business processes make an ordered structure with decomposition and classification. Each business process should be uniquely named and numbered in the structure. The description of the individual business process should be represented as a diagram representing a sequence of activities.
+The business activities should include the first team - collection and organization of public data that is linked to the client's social media accounts, the sharing of this data to the future projections team, the second team - the projected results of possible client responses, the third section - the bot generation of potential client responses to specific consumer interactions based off of projection division proposed solutions, and a review by the fourth response division to ensure compliance to projection divisions desired solutions and social media accounts terms and service. 
+
 
 ## Business operational policies and rules
-This section is important! The business probably has a policies and procedures manual. Find it. Include in your page any of the policies and rules related to the business operation. 
-Describe logical propositions applied in conducting the business processes. The propositions may be conditions to start, branch and terminate the sequence of the business activities in the business processes; criteria for judgment in the business processes; or formula to evaluate a quantity, which will likely be addressed in functional requirements in the SyRS and SRS. The policies and rules shall be uniquely named and numbered, and shall be referenced in the description of the business processes.
+The business has the operational rules to not break any terms of service contracts with the social media companies hosting the accounts. And it also follows the terms and service of the advertisers for the content creator. It also has strict security measures to follow for all accounts, all devices that access the account, the company, and the bot's access and internal security. 
 
+ 
 ## Business operational constraints
+
 Describe conditions to be imposed in conducting the business process. The conditions may be on a performance constraint (e.g., the process shall be finished within a day after the triggering event occurs), or may be from a management requisite such as 'every occurrence of the process shall be monitored and recorded'.
 
 ## Business operational modes
