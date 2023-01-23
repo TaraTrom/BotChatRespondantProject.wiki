@@ -74,7 +74,8 @@ The necessary methods to conduct the business operation in an unsteady state are
 
 
 ## Business operational quality
-Define the level of quality required for the business operation. For example, a business process may address required urgency with higher priority than the reliability of the business process.
+The level of quality required for the business operation is higher than the reliability of a quick response. The need for client responses that elicit growth in the client's content channels is ranked higher than the need for the bot or other divisions to respond quickly to an influx of data or interactions.
+
 
 ## Business structure
 Identify and describe the structures in the business relevant to the system, such as organizational structure (divisions and departments), role and responsibility structures, geographic structures and resource sharing structures. There may be a need to align the system functions to these structures and to support future structural changes.
