@@ -26,24 +26,43 @@ https://ieeexplore-ieee-org.ezproxy.fgcu.edu/document/8559686/citations#citation
 ## 29148-2018 8.2.2 BRS example outline
 
    The requirements clause needs to be outlined in some efficient method in order to ensure the stakeholders hold an understanding of the requirements and their organization. An example is provided below of what organization will follow. 
+
        Introduction
+
            Business purpose
+
            Business scope
+
            Overview
+
            Definitions 
+
            Major stakeholders 
+
       References
+
       Business management requirements
+
            Business environment
+
            Mission, goals, and objectives
+
            Business model
+
            Information environment
+
      Business operational requirements
+
            Business processes
+
            Business operational policies and rules
+
            Business operational constraints
+
            Business operational modes
+
            Business operational quality
+
            Business structure
       
 https://ieeexplore-ieee-org.ezproxy.fgcu.edu/document/8559686/citations#citations
@@ -98,6 +117,7 @@ https://www.bridging-the-gap.com/business-analysis-process/
 
 ## "Software Requirements" Weigers book Ch. 4 The business analyst
    The business analyst tasks are as follows: define business requirements, plan the requirements approach, identify project stakeholders and user classes, elicit requirements, analyze requirements, document requirements, communicate requirements, lead requirements validation, facilitate requirements prioritization, and manage requirements (Weigers).
+
    The necessary analyst skills are as followed: listening skills, interviewing skills, thinking on your feet, analytical skills, systems thinking skills, learning skills, facilitation skills, leadership skills, observational skills, communication skills, organizational skills, modeling skills, interpersonal skills, and creativity (Weigers). 
    
 
