@@ -10,7 +10,8 @@ The business domain is defined by its name: Personal Social Media Managment. It 
 
 
 ## Overview
-Describe major internal divisions and external entities of the business domain concerned and how they are interrelated. A diagrammatic description is recommended.
+The major internal divisions of the business are the public image data collection based off of tags or direct interactions, monitoring public sentiment in future projections from data collected, and responding to comments left by users. The external entities of the business are the online users that interact with the media produced or individuals or organizations that affect the public perception of the client. The online consumers of the client's social media accounts interact with the three internal divisions in different ways. Any user that provides a tag, hashtag, at, or direct interaction to the client's social media provides data to be collected. This data is then fed to the future projections division to allow the company to select crafted responses aimed at improving public perception. These solutions are then transferred to the response division that implements the preferred response to the public. 
+
 
 ## Definitions
   Any words that are used in a special way within the business or organization.
