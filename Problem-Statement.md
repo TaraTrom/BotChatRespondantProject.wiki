@@ -3,7 +3,9 @@ Determining what kinds of chat bot responses would be acceptable for the client 
 
 
 # Assumptions
-* The bot will respond to chat messages
-* The bot will not crash
-* The software will not be hacked and used by third party
+* The bot will respond to chat messages.
+* The bot will not crash.
+* The software will not be hacked and used by third party.
+* The software will not lose support and receive updates for any error encountered for five years. 
+
 
